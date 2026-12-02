@@ -66,10 +66,6 @@
   <img src="https://streak-stats.demolab.com/?user=noorsaba02&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/noorsaba02?style=for-the-badge&logo=github&color=0e75b6" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/noorsaba02/online-luxe-shop-webpage?style=for-the-badge&logo=github&color=0e75b6" alt="Luxe Shop stars" />
-</p>
 
 ---
 
