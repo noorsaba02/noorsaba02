@@ -59,7 +59,6 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=noorsaba02&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noorsaba02&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
@@ -68,7 +67,8 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=noorsaba02&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
+  <img src="https://img.shields.io/github/followers/noorsaba02?style=for-the-badge&logo=github&color=0e75b6" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/noorsaba02/online-luxe-shop-webpage?style=for-the-badge&logo=github&color=0e75b6" alt="Luxe Shop stars" />
 </p>
 
 ---
