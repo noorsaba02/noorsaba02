@@ -14,7 +14,7 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 B.E. in Electronics & Communication Engineering 
+- 🎓 B.E. in Electronics & Communication Engineering
 - ☕ Java Full Stack Developer, building with Spring Boot, React.js and MySQL
 - 🤖 Past experience in AI/ML and IoT through internships
 - 📍 Based in Bangalore, India
@@ -52,7 +52,7 @@
 | Project | Description | Stack |
 |---------|-------------|-------|
 | [CareerNest (🚧 in progress)](https://github.com/noorsaba02/CareerNest-Job-Portal-) | Full-stack job portal with job search by keyword and location, and job posting | `React` `Spring Boot` `MySQL` `Hibernate` |
-|[Luxe Shop](https://github.com/noorsaba02/online-luxe-shop-webpage) | Responsive e-commerce frontend with product search, category filters, sorting, cart and wishlist | `React.js` `JavaScript` `CSS` |
+| [Luxe Shop](https://github.com/noorsaba02/online-luxe-shop-webpage) | Responsive e-commerce frontend with product search, category filters, sorting, cart and wishlist | `React.js` `JavaScript` `CSS` |
 
 ---
 
@@ -76,7 +76,7 @@
 ## 🌐 Connect with Me
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/noor-saba-2a2599313"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.instagram.com/noor._.saba__"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="mailto:noorsaba02003@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
